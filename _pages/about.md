@@ -19,8 +19,4 @@ My expertise encompasses a broad spectrum of statistical techniques and tools, i
 
 
 
-One of the coolest computational skills I've picked up for research is high-performance computing (HPC). I run large-scale simulations on HPC servers in the university or on cloud-based platforms, like AWS EC2. Using HPC, simulations that would’ve taken months on a regular computer now wrap up in just a week or even days! This kind of power opens the door to more ambitious, complex, and exciting research questions.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wnk4242/wnk4242.github.io/master/images/sbatchhprc.gif" />
-</p>
+One of the coolest computational skills I've picked up for research is [high-performance computing (HPC)](https://hprc.tamu.edu/). I run large-scale simulations on HPC servers in the university or on cloud-based platforms, like AWS EC2. Using HPC, simulations that would’ve taken months on a regular computer now wrap up in just a week or even days! This kind of power opens the door to more ambitious, complex, and exciting research questions.
