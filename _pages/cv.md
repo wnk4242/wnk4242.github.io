@@ -15,7 +15,7 @@ redirect_from:
 **Address:** College Station, TX
 
 **E-mail:** [wangnaike@tamu.edu](mailto:wangnaike@tamu.edu)  
-[Read my most update-to-date CV here.](https://wnk4242.github.io/files/CV 2026.pdf)
+[Read my most update-to-date CV here.](https://wnk4242.github.io/files/CV_2026.pdf)
 
 ## Education
 
