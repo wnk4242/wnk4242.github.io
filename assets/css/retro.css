@@ -1,5 +1,5 @@
 /* A retro reading mode, scoped so the existing Academic Pages theme remains intact. */
-.retro-chrome, .retro-status, .academic-classic-switch { display: none; }
+.retro-chrome, .academic-classic-switch { display: none; }
 html.no-js .retro-mode-control { display: none; }
 html[data-site-mode] .academic-classic-switch {
   display: inline-flex; align-items: center; justify-content: center; gap: .45em;
@@ -33,7 +33,7 @@ html[data-site-mode="retro"] body {
 html[data-site-mode="retro"] .masthead,
 html[data-site-mode="retro"] .academic-classic-switch { display: none; }
 html[data-site-mode="retro"] .retro-chrome { display: block; }
-.retro-titlebar, .retro-toolbar, .retro-location, .retro-status {
+.retro-titlebar, .retro-toolbar, .retro-location {
   background: linear-gradient(180deg, #dddde3, #b5b5c2);
   color: #151522; font: bold 16px/1.2 "Courier New", monospace;
   box-shadow: var(--retro-bevel);
@@ -159,15 +159,6 @@ html[data-site-mode="retro"] #main a:hover { color: #9b2316; }
 html[data-site-mode="retro"] #main img { max-width: 100%; height: auto; border-radius: 0; }
 html[data-site-mode="retro"] #main table { display: block; overflow-x: auto; max-width: 100%; }
 html[data-site-mode="retro"] #main th, html[data-site-mode="retro"] #main td { font-family: Georgia, serif; }
-html[data-site-mode="retro"] .page__footer {
-  position: static; float: none; width: 100%; margin: 0; border: 0; background: var(--retro-silver);
-  color: #333345; animation: none; box-shadow: var(--retro-bevel);
-}
-html[data-site-mode="retro"] .page__footer footer { margin: 0; max-width: none; padding: 0 18px 14px; }
-html[data-site-mode="retro"] .retro-status { display: block; margin: 0 -18px 9px; padding: 11px 18px; }
-html[data-site-mode="retro"] .retro-status i { color: #36388c; margin-right: 7px; }
-html[data-site-mode="retro"] .page__footer a { color: #272746; }
-html[data-site-mode="retro"] .page__footer-follow li, html[data-site-mode="retro"] .page__footer-copyright { font: 12px/1.5 "Courier New", monospace; }
 html[data-site-mode] button:focus-visible, html[data-site-mode] a:focus-visible { outline: 3px solid #426cba; outline-offset: 3px; }
 @media (max-width: 900px) {
   .retro-toolbar { gap: 6px; padding: 8px 10px; }
@@ -206,8 +197,7 @@ html[data-site-mode] button:focus-visible, html[data-site-mode] a:focus-visible 
 }
 @media print {
   html[data-site-mode="retro"] body { background: #fff !important; color: #000 !important; }
-  html[data-site-mode="retro"] .retro-chrome, .academic-classic-switch,
-  html[data-site-mode="retro"] .retro-status { display: none !important; }
+  html[data-site-mode="retro"] .retro-chrome, .academic-classic-switch { display: none !important; }
   html[data-site-mode="retro"] #main { display: block; padding: 0; }
   html[data-site-mode="retro"] #main > .sidebar { display: none; }
   html[data-site-mode="retro"] #main > .page, html[data-site-mode="retro"] #main > .archive { background: #fff; box-shadow: none; border: 0; }
