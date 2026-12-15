@@ -15,7 +15,7 @@ redirect_from:
 **Address:** College Station, TX
 
 **E-mail:** [wangnaike@tamu.edu](mailto:wangnaike@tamu.edu)  
-[Read my most update-to-date CV here.](https://github.com/wnk4242/wnk4242.github.io/blob/master/files/CV_2026.pdf)
+[View my most up-to-date CV.]({{ site.cv_url }})
 
 ## Education
 
@@ -40,7 +40,7 @@ Advisor: Christopher G. Thompson
 
 ### Preprints
 
-- **Wang, N.** (2025). Seeing beyond replication success: A classification framework for evaluating multi-lab replication outcomes using meta-analytic Bayes factors. _PsyArXiv_. [(available here)](https://osf.io/preprints/psyarxiv/a42c6_v2)
+- **Wang, N.** (2026). Seeing beyond replication success: A framework for evaluating multi-lab replication outcomes using meta-analytic Bayes factors (version 2). _PsyArXiv_. [(available here)](https://osf.io/preprints/psyarxiv/a42c6_v2)
 
 ### Conference Presentations
 
@@ -54,10 +54,6 @@ Advisor: Christopher G. Thompson
 - **Wang, N.** (2023b, March). Underpowered studies and overrepresented significant findings in educational psychology: An examination of statistical power of meta-analyses in top educational psychology journals [Roundtable session]. Annual meeting of the Texas Universities’ Educational Statistics and Psychometrics, Austin, TX. [(available here)](https://wnk4242.github.io/files/power%20paper.pdf)
 - **Wang, N.**, & Liu, C. (2017). The effectiveness of sex offender registration and notification laws with juvenile sex offenders: A systematic review [Poster presentation]. 2017 American Psychological Association Annual Convention, Washington, DC.
 - **Wang, N.**, Denisenkov, P., Robinson, J., Belden, A., & Jeglic, E. (2016). Collateral consequences of sex offender registration laws: A systematic review [Poster presentation]. 21st Annual Joint New York State Association for the Treatment of Sexual Abusers and Alliance Conference, Albany, NY.
-
-### Under Review
-
-- **Wang, N.** (under review). Seeing beyond replication success: A classification framework for evaluating multi-lab replication-success metrics.
 
 ### In Preparation
 

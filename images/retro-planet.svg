@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38">
+  <title>Naike Wang</title>
+  <defs>
+    <radialGradient id="planet" gradientUnits="userSpaceOnUse" cx="14.2" cy="13.3" r="24.4">
+      <stop stop-color="#b8ccff"/>
+      <stop offset=".45" stop-color="#535fc8"/>
+      <stop offset=".78" stop-color="#192868"/>
+    </radialGradient>
+  </defs>
+  <circle cx="20.5" cy="20.5" r="13.5" fill="#fff"/>
+  <circle cx="19.5" cy="19.5" r="12.5" fill="url(#planet)" stroke="#15245d" stroke-width="2"/>
+  <g transform="translate(19 19) rotate(-28)" fill-rule="evenodd">
+    <path fill="#1a1d50" d="M-20 0a20 7 0 1 0 40 0a20 7 0 1 0-40 0 M-16 0a16 3 0 1 0 32 0a16 3 0 1 0-32 0"/>
+    <path fill="#eab766" d="M-19 0a19 6 0 1 0 38 0a19 6 0 1 0-38 0 M-16 0a16 3 0 1 0 32 0a16 3 0 1 0-32 0"/>
+  </g>
+</svg>

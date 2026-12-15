@@ -10,7 +10,8 @@ locale                   : "en-US"
 title                    : "Naike (Nick) Wang"
 title_separator          : "-"
 name                     : &name "Naike (Nick) Wang"
-description              : &description "personal description"
+description              : &description "Naike Wang, PhD, quantitative psychologist working on metascience, Bayesian meta-analysis, AI-assisted research, and open research tools."
+cv_url                   : "/files/CV_2026.pdf"
 url                      : https://wnk4242.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "wnk4242/wnk4242.github.io"
@@ -102,7 +103,7 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "/wangnaike/"
+  linkedin         : "wangnaike"
   orcid            : #"http://orcid.org/yourorcidurl"
   pinterest        :
   soundcloud       :
