@@ -1,4 +1,4 @@
-/* Classic is the default. Only the presentation changes; all routes are shared. */
+/* Use the page default unless a theme link or a saved preference overrides it. */
 (function () {
   "use strict";
   var root = document.documentElement;
@@ -7,13 +7,17 @@
   function remember(mode) {
     try { window.localStorage.setItem(key, mode); } catch (error) { /* Private browsing. */ }
   }
-  var mode = "classic";
+  var mode = root.getAttribute("data-site-mode") || "retro";
   try {
-    var saved = window.localStorage.getItem(key);
-    if (valid(saved)) mode = saved;
     var requested = new URLSearchParams(window.location.search).get("theme");
-    if (valid(requested)) { mode = requested; remember(mode); }
-  } catch (error) { /* Classic remains available without storage. */ }
+    if (valid(requested)) {
+      mode = requested;
+      remember(mode);
+    } else {
+      var saved = window.localStorage.getItem(key);
+      if (valid(saved)) mode = saved;
+    }
+  } catch (error) { /* Keep the page default if storage is unavailable. */ }
   root.setAttribute("data-site-mode", mode);
   function sync() {
     var isRetro = mode === "retro";
