@@ -14,10 +14,13 @@ var breaks = [];
 
 function updateNav() {
 
+  // The alternate theme hides this menu. Never measure a hidden or empty nav.
+  if (!$nav.is(":visible") || !$nav.width()) { return; }
+
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
 
   // The visible list is overflowing the nav
-  if($vlinks.width() > availableSpace) {
+  if($vlinks.width() > availableSpace && $vlinks.children().length > 1) {
 
     // Record the width of the list
     breaks.push($vlinks.width());
@@ -52,7 +55,7 @@ function updateNav() {
   $btn.attr("count", breaks.length);
 
   // Recur if the visible list is still overflowing the nav
-  if($vlinks.width() > availableSpace) {
+  if($vlinks.width() > availableSpace && $vlinks.children().length > 1) {
     updateNav();
   }
 

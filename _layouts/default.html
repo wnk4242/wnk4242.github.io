@@ -9,17 +9,21 @@ layout: compress
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    <link rel="stylesheet" href="{{ base_path }}/assets/css/retro.css">
+    <script src="{{ base_path }}/assets/js/site-mode.js"></script>
   </head>
 
-  <body>
+  <body data-academic-page="{{ page.url | escape }}">
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
+    {% include retro-chrome.html %}
 
     {{ content }}
 
     <div class="page__footer">
       <footer>
+        <div class="retro-status"><i class="fas fa-book-open" aria-hidden="true"></i> Academic homepage.</div>
         {% include footer/custom.html %}
         {% include footer.html %}
       </footer>

@@ -3,20 +3,19 @@ permalink: /
 title: ""
 excerpt: "About me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
-# About me [(View CV)](https://drive.google.com/file/d/1y_pM1ZV8IzyI-TUmDMtFYDz1x3BKGa2z/view?usp=drive_link)
 
-My PhD journey is driven by a curiosity about how we can enhance research replicability. My work is dedicated to improving the evaluation and planning of close replications, as well as assessing the credibility of psychological findings. As an aspiring early-career researcher, my ultimate goal is to pioneer methods for guiding science to make our research more robust and reproducible. 
+# About me [(View CV)]({{ site.cv_url }})
 
-My [doctoral work](https://wnk4242.github.io/research/) introduces a new replication success classification framework for multisite direct replication studies (e.g., the ManyLab replication projects) that goes beyond the traditional binary distinction of replication success and failure by distinguishing between true and false replication successes and failures. My work reveals how bias (_p_-hacking and publication bias) and study-level factors (e.g., statistical power) dynamically shape the replication outcomes. I developed a [Shiny app](https://quantpsych.shinyapps.io/AnatomyofReplicationSuccess/) to visualize this framework.
+I am a quantitative psychologist with a PhD in Educational Psychology (Research, Measurement, and Statistics) from Texas A&M University. My research focuses on metascience, particularly research replicability, Bayesian evidence synthesis, and the use of large language models in scientific research. I develop statistical methods and practical tools that help researchers conduct more transparent and reproducible research.
 
-I also work on methodological issues in meta-analytic methods, with a particular focus on the meta-analysis of proportions. My comprehensive [tutorial](https://www.researchgate.net/publication/375451196_Conducting_Meta-analyses_of_Proportions_in_R) in this area has become a widely referenced resource in fields such as epidemiology, medicine, public health, and more. I collaborate with researchers from diverse disiplines to conduct systematic reviews and meta-analyses. I have developed a research tool for systematic review called [CoviPanel](https://github.com/wnk4242/CoviPanel). It is a ChatGPT-assisted browser extension built for facilitating title and abstract screening in Covidence.
+My [doctoral research](/research/#research-replicability) investigates how we should evaluate the results of multi-lab direct replications. I developed a framework that distinguishes true and false replication successes and failures, and compared meta-analytic Bayes factors with conventional meta-analysis through large-scale simulations. The [preprint](https://osf.io/preprints/psyarxiv/a42c6_v2), [replication framework app](https://quantpsych.shinyapps.io/AnatomyofReplicationSuccess/), and [probability model app](https://quantpsych.shinyapps.io/RepSuccessModel/) are available online.
 
-My expertise encompasses a broad spectrum of statistical techniques and tools, including Monte Carlo simulations, high-performance computing, Shiny App development, Bayesian analysis, mixed-effects modeling, among others. With nearly a decade of experience in statistical programming using R, I am passionate about educating the public in R programming for the greater good. You can view my video tutorial to see a glimpse of my teaching approach in R, [available here](https://www.youtube.com/watch?v=2wbXTFvaRnM&t=764s).
+My recent work examines whether GPT models select questionable research practices when asked to conduct statistical analyses. In [two preregistered experiments](https://github.com/wnk4242/AI-phacking), we investigate how task instructions, preregistration, and sequential statistical feedback influence AI-assisted analytical decisions. I built an [interactive AI p-hacking sandbox](https://quantpsych.shinyapps.io/aiphack/) to let researchers explore and replay AI-selected analysis paths.
 
+I also develop [research software](/software/) for systematic reviews and meta-analyses, including [CoviPanel](https://github.com/wnk4242/CoviPanel), [CoviPanel-CLI](https://github.com/wnk4242/CoviPanel-CLI), and [CoviExtract](https://github.com/wnk4242/CoviExtract), a multi-agent dashboard for extracting and verifying data from full-text papers.
 
-
-One of the coolest computational skills I've picked up for research is [high-performance computing (HPC)](https://hprc.tamu.edu/). I run large-scale simulations on HPC servers in the university or on cloud-based platforms, like AWS EC2. Using HPC, simulations that would’ve taken months on a regular computer now wrap up in just a week or even days! This kind of power opens the door to more ambitious, complex, and exciting research questions.
+I work with researchers across disciplines on systematic reviews and meta-analyses, and enjoy teaching quantitative methods. My [tutorial on meta-analyses of proportions in R](https://www.researchgate.net/publication/375451196_Conducting_Meta-analyses_of_Proportions_in_R) and its [video walkthrough](https://www.youtube.com/watch?v=2wbXTFvaRnM&t=764s) are resources for applied researchers. My methodological toolkit includes Monte Carlo simulation, Bayesian analysis, multilevel modeling, R, Python, Shiny, and high-performance computing.
