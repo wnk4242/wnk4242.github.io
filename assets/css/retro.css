@@ -70,18 +70,27 @@ html[data-site-mode="retro"] .retro-chrome { display: block; }
 .retro-location { display: flex; align-items: center; gap: 12px; padding: 9px 18px; font-size: 14px; }
 .retro-location-value { flex: 1; min-width: 0; background: #fff; box-shadow: inset 2px 2px 0 #777788, inset -1px -1px 0 #fff; padding: 7px 10px; overflow-wrap: anywhere; font-weight: 400; }
 .retro-hero {
-  min-height: 158px; padding: 23px 16px 26px; text-align: center;
-  background: #050619 url("../../images/retro-starfield.webp") center center/100% auto no-repeat;
+  position: relative; display: grid; justify-items: center; padding: 23px 16px 26px; text-align: center;
+  font-size: clamp(16px, 2.1vw, 28px);
+  --starfield: url("../../images/retro-starfield.webp");
+  background: #050619 var(--starfield) left center / 128% auto no-repeat;
   color: #f2f2ff;
 }
+/* Show the galaxy from the right edge of the starfield at the same scale as the text. */
+.retro-hero::after {
+  content: ""; position: absolute; right: 4%; top: 50%; transform: translateY(-50%);
+  width: 3.5em; height: 3em; pointer-events: none;
+  background: var(--starfield) right 42% / 20em auto no-repeat;
+  mask-image: radial-gradient(ellipse closest-side, black 62%, transparent);
+}
 .retro-name {
-  font: 700 clamp(35px, 6.1vw, 86px)/1 Georgia, "Times New Roman", serif; letter-spacing: .035em;
+  font: 700 1.15em/1 Georgia, "Times New Roman", serif; letter-spacing: .035em;
   display: inline-block; color: #ecedf8;
   background: linear-gradient(#fff 12%, #e5e6f0 32%, #9294ab 46%, #f2f3fc 49%, #575b73 73%, #e4e7ff 94%);
   -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-  -webkit-text-stroke: .7px #eeeef6; filter: drop-shadow(2px 3px 0 #1c234b);
+  -webkit-text-stroke: .02em #eeeef6; filter: drop-shadow(.05em .07em 0 #1c234b);
 }
-.retro-hero p { margin: 8px 0 0; font: italic bold clamp(16px, 2.1vw, 28px)/1.3 Georgia, serif; color: #ebebff; }
+.retro-hero p { margin: 8px 0 0; font: italic bold 1em/1.3 Georgia, serif; color: #ebebff; transition: none; }
 html[data-site-mode="retro"] #main {
   max-width: 1440px; margin: 0 auto 23px; padding: 0 24px;
   display: grid; grid-template-columns: minmax(218px, 22%) minmax(0, 1fr); gap: 14px; align-items: start;
@@ -180,8 +189,9 @@ html[data-site-mode] button:focus-visible, html[data-site-mode] a:focus-visible 
   .retro-icon { font-size: 15px; }
   .retro-mode-control { grid-column: 1 / -1; min-height: 36px; }
   .retro-location { padding: 7px 10px; gap: 7px; font-size: 12px; }
-  .retro-hero { min-height: 124px; padding: 24px 10px 20px; background-size: auto 100%; background-position: center; }
-  .retro-hero p { font-size: 15px; }
+  .retro-hero { font-size: 15px; padding: 24px 10px 20px; }
+  .retro-hero::after { top: calc(24px + .575em); }
+  .retro-hero p { text-wrap: balance; }
   html[data-site-mode="retro"] #main { display: flex; flex-direction: column; gap: 12px; padding: 0 9px; }
   html[data-site-mode="retro"] #main > .sidebar { order: 2; padding: 17px; }
   html[data-site-mode="retro"] #main > .page, html[data-site-mode="retro"] #main > .archive { order: 1; padding: 21px 17px; font-size: 17px; }
