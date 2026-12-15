@@ -5,12 +5,12 @@ layout: compress
 {% include base_path %}
 
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js" data-site-mode="retro">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
     <link rel="stylesheet" href="{{ base_path }}/assets/css/retro.css">
-    <script src="{{ base_path }}/assets/js/site-mode.js"></script>
+    <script src="{{ base_path }}/assets/js/site-mode.js?v=2"></script>
   </head>
 
   <body data-academic-page="{{ page.url | escape }}">

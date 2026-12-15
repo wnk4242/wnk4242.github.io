@@ -1,5 +1,6 @@
 /* A retro reading mode, scoped so the existing Academic Pages theme remains intact. */
 .retro-chrome, .retro-status, .academic-classic-switch { display: none; }
+html.no-js .retro-mode-control { display: none; }
 html[data-site-mode] .academic-classic-switch {
   display: inline-flex; align-items: center; justify-content: center; gap: .45em;
   flex: 0 0 auto; padding: .42em .7em; font: 600 .68rem/1.4 Arial, sans-serif;
@@ -171,7 +172,7 @@ html[data-site-mode] button:focus-visible, html[data-site-mode] a:focus-visible 
   html[data-site-mode="classic"] .masthead__menu { flex-wrap: wrap; gap: .4em; }
   html[data-site-mode="classic"] .masthead__menu > .greedy-nav { flex-basis: 100%; }
   html[data-site-mode="classic"] .academic-classic-switch { margin-left: auto; }
-  .retro-titlebar { font-size: 15px; padding: 10px 13px; gap: 12px; }
+  .retro-titlebar { font-size: 15px; padding: 10px 13px; gap: 12px; text-wrap: balance; }
   .retro-planet { width: 21px; height: 21px; }
   .retro-planet::after { width: 29px; height: 9px; left: -6px; top: 4px; border-width: 2px; }
   .retro-toolbar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
