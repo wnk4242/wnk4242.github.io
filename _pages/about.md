@@ -10,7 +10,7 @@ redirect_from:
 
 # About me [(View CV)]({{ site.cv_url }})
 
-I am a quantitative psychologist with a PhD in Educational Psychology (Research, Measurement, and Statistics) from Texas A&M University. My research focuses on metascience, particularly research replicability, Bayesian evidence synthesis, and the use of large language models in scientific research. I develop statistical methods and practical tools that help researchers conduct more transparent and reproducible research.
+I am a quantitative psychologist with a PhD in Educational Psychology (Research, Measurement, and Statistics) from Texas A&M University. My research focuses on metascience, particularly research replicability and the use of large language models in scientific research. I develop statistical methods and practical tools that help researchers conduct more transparent and reproducible research.
 
 My [doctoral research](/research/#research-replicability) investigates how we should evaluate the results of multi-lab direct replications. I developed a framework that distinguishes true and false replication successes and failures, and compared meta-analytic Bayes factors with conventional meta-analysis through large-scale simulations. The [preprint](https://osf.io/preprints/psyarxiv/a42c6_v2), [replication framework app](https://quantpsych.shinyapps.io/AnatomyofReplicationSuccess/), and [probability model app](https://quantpsych.shinyapps.io/RepSuccessModel/) are available online.
 
